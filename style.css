@@ -17,7 +17,6 @@ a {
 }
 
 a:hover {
-    background-color: rgba(0, 0, 139, 0.1);
     transform: none;
     box-shadow: none;
 }

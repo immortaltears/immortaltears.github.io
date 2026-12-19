@@ -8,7 +8,7 @@ body {
 }
 
 a {
-    color: #00008b;
+    color: #00688b;
     font-weight: bold;
     border-radius: 4px;
     background-color: transparent;
@@ -21,4 +21,5 @@ a:hover {
     transform: none;
     box-shadow: none;
     text-shadow: 0 0 3px white;
+    text-decoration: underline;
 }

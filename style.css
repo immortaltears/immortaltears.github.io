@@ -12,11 +12,13 @@ a {
     font-weight: bold;
     border-radius: 4px;
     background-color: transparent;
-    transition: all 0.3s ease;
+    transition: all 1s ease;
     display: inline-block;
+    text-decoration: none;
 }
 
 a:hover {
     transform: none;
     box-shadow: none;
+    text-shadow: 0 0 3px white;
 }

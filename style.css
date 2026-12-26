@@ -42,3 +42,7 @@ a:hover {
     display: flex;
     flex-direction: row;
 }
+
+.ctr {
+    text-align: center;
+}
